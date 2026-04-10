@@ -7,10 +7,10 @@ class Student:
         print("Name:", self.name, "| Roll:", self.roll)
 
 
-# List to store students
+
 students = []
 
-# Function to add student
+
 def add_student():
     name = input("Enter name: ")
     roll = input("Enter roll number: ")
@@ -18,7 +18,6 @@ def add_student():
     students.append(s)
     print("Student added successfully!")
 
-# Function to display students
 def display_students():
     if not students:
         print("No students found.")
@@ -26,7 +25,6 @@ def display_students():
         for s in students:
             s.display()
 
-# Function to search student
 def search_student():
     roll = input("Enter roll number to search: ")
     found = False
@@ -38,7 +36,7 @@ def search_student():
     if not found:
         print("Student not found.")
 
-# Menu-driven program
+
 while True:
     print("\n1. Add Student")
     print("2. Display Students")
